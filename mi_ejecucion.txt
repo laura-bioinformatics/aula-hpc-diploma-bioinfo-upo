@@ -1,0 +1,15 @@
+Script ejecutado: 01-cola.sbatch
+
+Comando utilizado para enviarlo a la cola:
+sbatch 01-cola.sbatch
+
+Identificador del trabajo (JobID): 1
+
+Salida al consultar el estado del trabajo (squeue -u $USER):
+             JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+                 1  docencia     cola      hpc  R       0:11      1 aula01
+
+Contenido de la salida generada por el trabajo (cola-1.out):
+Trabajo 1 en codespaces-f53385
+2026-12-14T15:41:48+00:00
+2026-12-14T15:43:48+00:00
